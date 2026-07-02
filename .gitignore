@@ -1,0 +1,64 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+/out/
+/target/
+/build/
+/.settings/
+/.classpath
+/.project
+
+# IntelliJ IDEA
+/.idea/
+*.iws
+*.iml
+.idea/*
+
+# Node
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# VS Code
+/.vscode/
+/.claude/
+/report_build/
+/task_doc/
+/template_doc/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+*.docx
+*.py
+*.js
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Generated files
+out/
+
+# Package manager
+package-lock.json
+npm-debug.log
+package.json
+
+# Ignore workspace-specific files
+*.swp
+*.swo
